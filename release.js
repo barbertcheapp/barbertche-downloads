@@ -1,7 +1,5 @@
-// Preencha após validar e publicar o APK assinado.
-// Exemplo de apkUrl: https://github.com/CONTA/REPOSITORIO/releases/download/v1.0.0/barbertche.apk
 window.BARBERTCHE_RELEASE = {
-  apkUrl: "",
-  version: "",
-  size: "",
+  apkUrl: "https://github.com/barbertcheapp/barbertche-downloads/releases/download/v0.6.8/barbertche-0.6.8-5.apk",
+  version: "0.6.8",
+  size: "79,6 MB",
 };
