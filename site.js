@@ -1,4 +1,4 @@
-(() => {
+function aplicarRelease() {
   const release = window.BARBERTCHE_RELEASE;
   if (!release?.apkUrl) return;
 
@@ -25,4 +25,6 @@
     element.textContent = details.join(" · ");
     element.hidden = false;
   }
-})();
+}
+aplicarRelease();
+window.addEventListener("barbertche-release", aplicarRelease);
