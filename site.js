@@ -28,3 +28,10 @@ function aplicarRelease() {
 }
 aplicarRelease();
 window.addEventListener("barbertche-release", aplicarRelease);
+
+const iphoneDialog = document.getElementById("iphone-dialog");
+document.getElementById("iphone-open").addEventListener("click", () => iphoneDialog.showModal());
+document.getElementById("iphone-close").addEventListener("click", () => iphoneDialog.close());
+iphoneDialog.addEventListener("click", (event) => {
+  if (event.target === iphoneDialog) iphoneDialog.close();
+});

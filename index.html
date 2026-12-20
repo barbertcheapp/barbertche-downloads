@@ -36,11 +36,14 @@
             <button id="download-pending" class="button button-primary" type="button" disabled aria-describedby="download-status">
               Download em preparação
             </button>
-            <a class="button button-secondary" href="#instalar">Como instalar <span aria-hidden="true">↗</span></a>
+            <button id="iphone-open" class="button button-secondary button-iphone" type="button" aria-haspopup="dialog">
+              Baixar para iPhone <span aria-hidden="true">↓</span>
+            </button>
+            <a class="text-link install-link" href="#instalar">Como instalar <span aria-hidden="true">↗</span></a>
           </div>
           <p id="download-status" class="download-note" role="status">Estamos preparando a versão para download. Em breve, você poderá instalar por aqui.</p>
           <p id="release-details" class="release-details" hidden></p>
-          <p class="platform-note">Gratuito · Para celulares Android</p>
+          <p class="platform-note">Gratuito · Android (APK) e iPhone (pelo navegador)</p>
         </div>
         <figure class="hero-art">
           <img class="hero-logo" src="./assets/logo.png" width="1254" height="1254" alt="Logo da BarberTchê, com um barbeiro, ferramentas e detalhes dourados.">
@@ -95,6 +98,35 @@
         <p class="update-note">Para atualizar, volte a esta página e instale a nova versão sobre a anterior.</p>
       </section>
     </main>
+
+
+    <dialog id="iphone-dialog" class="modal" aria-labelledby="iphone-title">
+      <div class="modal-box">
+        <button class="modal-close" id="iphone-close" type="button" aria-label="Fechar">×</button>
+        <p class="eyebrow">INSTALAÇÃO NO IPHONE</p>
+        <h2 id="iphone-title">Instale pelo Safari.</h2>
+        <p class="modal-lead">No iPhone, a BarberTchê é instalada direto do site, sem App Store. Leva menos de um minuto.</p>
+        <ol class="steps">
+          <li>
+            <h3>Acesse o link no Safari</h3>
+            <p>Abra <a class="inline-link" href="https://barbertche-web.vercel.app/" target="_blank" rel="noopener">barbertche-web.vercel.app</a> no Safari, o navegador do iPhone. É o jeito mais simples e que funciona em qualquer versão do iOS.</p>
+          </li>
+          <li>
+            <h3>Toque em Compartilhar</h3>
+            <p>É o ícone de quadrado com uma seta para cima, na barra inferior do Safari.</p>
+          </li>
+          <li>
+            <h3>Adicionar à Tela de Início</h3>
+            <p>Role o menu para baixo e escolha “Adicionar à Tela de Início”.</p>
+          </li>
+          <li>
+            <h3>Toque em Adicionar</h3>
+            <p>Confirme no canto superior direito. O ícone da BarberTchê aparece na tela do iPhone e abre como um aplicativo.</p>
+          </li>
+        </ol>
+        <a class="button button-primary modal-open-site" href="https://barbertche-web.vercel.app/" target="_blank" rel="noopener">Abrir o site <span aria-hidden="true">↗</span></a>
+      </div>
+    </dialog>
 
     <footer class="site-footer wrap">
       <div>
