@@ -12,3 +12,6 @@ O botão de download fica indisponível enquanto `apkUrl` estiver vazio ou invá
 Para uma prévia local, abra `index.html` no navegador. Os arquivos usam caminhos relativos para funcionar também em páginas de projeto do GitHub.
 
 As páginas de privacidade e exclusão usam as rotas públicas do backend atual. Confira sua disponibilidade antes de divulgar a página.
+
+## Aviso de versão nova no app
+O app lê `version.json` (raiz do site) ao abrir. A cada release, atualize `versionCode` (o mesmo do `app.json` do app) e `versionName` neste arquivo.
