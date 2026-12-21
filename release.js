@@ -1,7 +1,7 @@
 // Fallback sem número de versão: se a API do GitHub falhar (ex.: limite de requisições),
-// o botão leva à página da release mais recente, que nunca fica desatualizada.
+// o botão baixa direto o APK da release mais recente (arquivo de nome fixo, sem depender da API).
 window.BARBERTCHE_RELEASE = {
-  apkUrl: "https://github.com/barbertcheapp/barbertche-downloads/releases/latest",
+  apkUrl: "https://github.com/barbertcheapp/barbertche-downloads/releases/latest/download/barbertche.apk",
 };
 
 fetch("https://api.github.com/repos/barbertcheapp/barbertche-downloads/releases/latest")
